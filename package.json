@@ -1,0 +1,21 @@
+{
+  "name": "almoxarifado-modal-flask-publicavel",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run api\" \"npm run web\"",
+    "api": "python backend/app.py",
+    "web": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "vite": "^6.3.5"
+  },
+  "devDependencies": {}
+}
