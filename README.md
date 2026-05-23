@@ -1,74 +1,70 @@
-# Almoxarifado Modal do Brasil - Versão Web Publicável
+ Almoxarifado Modal do Brasil
 
-Esta versão atende ao requisito de back-end em Python.
+Sistema web de controle de estoque desenvolvido para automatizar processos internos da oficina da Modal do Brasil.
 
-## Tecnologias
+ Funcionalidades
 
-- Front-end: React, HTML5, CSS3 e JavaScript
-- Back-end: Python com Flask
-- Banco de dados: SQLite
-- Deploy sugerido: Vercel (front-end) + Render (back-end)
+* Login e autenticação de usuários
+* Cadastro de produtos
+* Controle de entrada e saída de estoque
+* Histórico automático de movimentações
+* Identificação de estoque crítico
+* Busca de produtos
+* Filtro por categoria
+* Paginação dinâmica
+* Importação de planilha Excel
+* Unificação automática de itens duplicados
+* Exportação CSV
+* Backup do banco de dados
 
-## Executar localmente
+ Tecnologias Utilizadas
 
-No Windows, você pode clicar em:
+ Front-end
 
-```txt
-executar_local.bat
-```
+* React
+* HTML5
+* CSS3
+* JavaScript
 
-Ou executar manualmente:
+ Back-end
+
+* Python Flask
+
+ Banco de Dados
+
+* SQLite
+
+## Objetivo
+
+O sistema foi desenvolvido com foco em simplicidade, praticidade e rastreabilidade, buscando melhorar o controle operacional do estoque da oficina.
+
+ Como Executar
+
+ Front-end
 
 ```bash
-py -m pip install -r backend/requirements.txt
 npm install
 npm run dev
 ```
 
-Acesse:
+ Back-end
 
-```txt
-http://localhost:5173
+```bash
+cd backend
+pip install -r requirements.txt
+python app.py
 ```
 
-Login padrão:
+ Login Padrão
+
+Usuário:
 
 ```txt
-Usuário: admin
-Senha: admin123
+admin
 ```
 
-## Publicar o back-end Flask no Render
-
-1. Envie este projeto para o GitHub.
-2. No Render, crie um novo serviço do tipo Web Service.
-3. Conecte o repositório do GitHub.
-4. Use estas configurações:
+Senha:
 
 ```txt
-Root Directory: backend
-Build Command: pip install -r requirements.txt
-Start Command: gunicorn app:app
+admin123
 ```
-
-5. Após publicar, copie a URL da API. Exemplo:
-
-```txt
-https://almoxarifado-modal-api.onrender.com
-```
-
-## Publicar o front-end na Vercel
-
-1. Entre na Vercel.
-2. Importe o repositório do GitHub.
-3. Configure a variável de ambiente:
-
-```txt
-VITE_API_URL=https://SUA-API-DO-RENDER.onrender.com/api
-```
-
-4. Faça o deploy.
-
-## Observação sobre SQLite no Render gratuito
-
-O SQLite funciona para demonstração e apresentação do Projeto Integrador. Para uso real contínuo, recomenda-se migrar futuramente para PostgreSQL em nuvem.
